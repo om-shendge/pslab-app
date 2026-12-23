@@ -117,6 +117,7 @@ class InstrumentsGraph extends StatelessWidget {
       color: chartTextColor,
       fontSize: labelFontSize,
       fontWeight: FontWeight.bold,
+      fontFeatures: const [FontFeature.tabularFigures()],
     );
     final rightReservedSize = rightTitlesWidget != null ? 28.0 : 0.0;
     final rightAxisNameSize = rightAxisLabel != null ? 16.0 : 0.0;
